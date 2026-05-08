@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/buraq",
     "maintainers": [
       {
@@ -16,71 +16,143 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "buraq",
-    "name": "Al-Burāq (البُراق)",
-    "aliases": [],
+    "name": "Al-Burāq",
+    "aliases": [
+      { "name": "البُراق", "language": "Arabic", "meaning": "'The lightning' / 'the bright one'" },
+      { "name": "Burāq", "language": "Arabic" },
+      { "name": "Borāq", "language": "Persian" }
+    ],
     "category": "MYTHOLOGICAL_CREATURE",
-    "subcategory": "Celestial Steed",
+    "subcategory": "Sacred celestial steed (Islamic tradition)",
     "tags": [
-      "decoded"
+      "islamic",
+      "isra-and-miraj",
+      "celestial-steed",
+      "sacred",
+      "hadith",
+      "religious",
+      "winged"
     ],
     "status": "documented",
     "description": {
-      "summary": "Al-Burāq, meaning \\\"the lightning\\\" in Arabic, is the sacred celestial steed in Islamic tradition that carried the Prophet Muhammad ﷺ during the miraculous night journey known as Isra and Mi'raj.",
-      "full": "Al-Burāq, meaning \\\"the lightning\\\" in Arabic, is the sacred celestial steed in Islamic tradition that carried the Prophet Muhammad ﷺ during the miraculous night journey known as Isra and Mi'raj. This heavenly creature transported the Prophet from the Sacred Mosque in Mecca to the Al-Aqsa Mosque in Jerusalem, and then ascended through the seven heavens to the Divine Presence. Described as a radiant, winged creature with extraordinary speed, Buraq represents one of the most profound and sacred narratives in Islamic spirituality, connecting earthly reality with divine revelation. The journey and its mount hold deep theological significance for Muslims worldwide and have inspired countless works of Islamic art, literature, and devotional expression across fourteen centuries."
+      "summary": "Al-Burāq is the celestial steed of Islamic tradition that, according to Hadith narrations, carried the Prophet Muhammad on the Isra and Mi'raj — the night journey from the Sacred Mosque in Mecca to the Al-Aqsa Mosque in Jerusalem and the subsequent ascent through the seven heavens.",
+      "full": "Al-Burāq (Arabic: البُراق, 'the lightning' or 'the bright one') is a sacred celestial steed in Islamic tradition. According to Hadith narrations transmitted in Sahih al-Bukhari, Sahih Muslim, and other canonical collections, Al-Burāq was sent by the angel Jibrīl (Gabriel) to carry the Prophet Muhammad on the Isra and Mi'raj — the miraculous night journey from al-Masjid al-Haram (the Sacred Mosque in Mecca) to al-Masjid al-Aqsa (the Furthest Mosque, identified with the site in Jerusalem), and then the celestial ascent (mi'raj) through the seven heavens to the divine presence. Hadith descriptions of Al-Burāq are concise: 'a white animal, smaller than a mule and bigger than a donkey,' whose stride covers as far as the eye can see. Some traditions also relate that Al-Burāq carried the Prophet Ibrahim (Abraham) between Mecca and Canaan. The Quran refers to the night journey in Surah al-Isra (17:1) without naming the steed; the name Al-Burāq comes from the Hadith literature. Visual depictions, especially in Persian, Mughal, and Ottoman manuscript painting from roughly the 14th century onward, often portray Al-Burāq as a winged equine with a human (frequently feminine) face — a feature not present in early textual descriptions but widely diffused through Islamic devotional art. Sites in Jerusalem associated with the journey — the Buraq Wall (the western wall of the Haram al-Sharif/Temple Mount, where tradition holds Al-Burāq was tethered) and the Buraq Mosque — remain places of religious significance and political contestation."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "From the Arabic root b-r-q (برق) meaning 'lightning' or 'to flash'. Some scholars (e.g., the Encyclopædia Iranica) note possible cross-influence with Middle Persian terms for a riding beast.",
+      "meaning": "'The lightning one' — a reference to extraordinary speed.",
+      "first_use": "Attested in Hadith collections of the 9th century CE; the night journey itself is traditionally dated to c. 621 CE."
     }
   },
+
   "classification": {
     "taxonomy": {
       "category": "MYTHOLOGICAL_CREATURE",
-      "type": "Celestial Steed",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "type": "Celestial steed",
+      "subtype": "Sacred winged equine",
+      "variant": "Islamic"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "pegasus", "name": "Pegasus", "relationship": "similar", "description": "Greek winged horse with celestial associations" },
+      { "id": "tianma", "name": "Tianma (天馬)", "relationship": "similar", "description": "Chinese 'heavenly horse', a celestial steed motif" },
+      { "id": "sleipnir", "name": "Sleipnir", "relationship": "similar", "description": "Norse eight-legged steed of Odin used to travel between worlds" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "coloration": ["white", "white with multicoloured saddlecloth (in art)"],
+      "features": [
+        { "feature": "Equine form smaller than a mule, larger than a donkey", "description": "Canonical Hadith description (Sahih al-Bukhari)", "frequency": "always" },
+        { "feature": "Extraordinary stride", "description": "Each step reaches as far as the eye can see", "frequency": "always" },
+        { "feature": "Wings (in artistic tradition)", "description": "Wings are common in Persian, Mughal, and Ottoman painting; not specified in early Hadith", "frequency": "common" },
+        { "feature": "Human (often feminine) face (in artistic tradition)", "description": "Common in Persian and Mughal Mi'raj paintings; not present in early textual sources", "frequency": "common" }
+      ],
+      "morphology": "Textual sources describe Al-Burāq simply as a swift white riding animal of moderate size; the iconographic tradition adds wings, a human face, and elaborate harness, particularly in Persianate manuscript painting."
     },
-    "abilities": [],
+    "abilities": [
+      { "ability": "Supernatural speed", "description": "Each stride covers as far as the eye can see; the entire night journey is completed in a single night", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Celestial flight", "description": "Bears the Prophet from earth through the seven heavens during the Mi'raj", "frequency": "always", "evidence_level": "folklore" },
+      { "ability": "Carriage of prophets", "description": "Tradition relates Al-Burāq carrying earlier prophets, particularly Ibrahim (Abraham)", "frequency": "occasional", "evidence_level": "folklore" }
+    ],
     "behavior": {
       "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "disposition": "neutral",
+      "social_structure": "solitary",
+      "habitat_preference": ["the heavens", "celestial plains beyond ordinary perception"],
+      "patterns": [
+        "Sent by the angel Jibrīl as a mount for prophets",
+        "Performs a single, long night journey rather than recurring travel"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
-      "countries": [],
-      "regions": []
+      "description": "A single mythological figure of universal scope within Islamic tradition. The narrative geography of the night journey runs from Mecca (al-Masjid al-Haram) to Jerusalem (al-Masjid al-Aqsa) and through the seven heavens.",
+      "continents": ["Asia"],
+      "countries": ["Saudi Arabia (Mecca)", "Israel / Palestine (Jerusalem)"],
+      "regions": [
+        "Hejaz",
+        "Levant",
+        "Jerusalem (Haram al-Sharif)"
+      ]
     },
-    "hotspots": [],
+    "hotspots": [
+      {
+        "name": "Al-Masjid al-Haram",
+        "location": {
+          "description": "The Sacred Mosque, Mecca",
+          "country": "Saudi Arabia",
+          "region": "Mecca",
+          "coordinates": { "latitude": 21.4225, "longitude": 39.8262 }
+        },
+        "peak_period": "c. 621 CE (traditional date of the Isra)",
+        "notes": "Starting point of the Isra in Islamic tradition."
+      },
+      {
+        "name": "Al-Masjid al-Aqsa / Buraq Wall",
+        "location": {
+          "description": "Al-Aqsa Mosque and the western wall of the Haram al-Sharif",
+          "country": "Israel / Palestine",
+          "region": "Jerusalem",
+          "coordinates": { "latitude": 31.7767, "longitude": 35.2356 }
+        },
+        "peak_period": "c. 621 CE (traditional date of the Isra) and continuing",
+        "notes": "Endpoint of the earthly portion of the night journey; the Buraq Wall is held by tradition to be where Al-Burāq was tethered."
+      }
+    ],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "c. 621 CE",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Traditional Islamic dating of the Isra and Mi'raj"
+      },
+      "peak_activity_periods": [
+        { "period": "9th–10th centuries CE", "description": "Compilation of Hadith collections describing Al-Burāq" },
+        { "period": "14th–17th centuries CE", "description": "Florescence of Persian, Mughal, and Ottoman Mi'raj painting" }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Islamic prophetic tradition, embedded in Hadith literature and the wider Mi'raj narrative tradition.",
+      "earliest_accounts": "Hadith narrations recorded in 9th-century collections; the Quranic reference in Surah al-Isra (17:1) does not name the steed.",
+      "folklore_connections": "Resonates with broader West and Central Asian motifs of the celestial winged steed."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "c. 621", "event": "Traditional date of the Isra and Mi'raj, in which Al-Burāq carries the Prophet Muhammad from Mecca to Jerusalem and through the seven heavens", "significance": "Defining narrative event of the tradition", "source": "Quran 17:1; Hadith collections" },
+      { "date": "9th century", "event": "Hadith collections of al-Bukhari (d. 870) and Muslim ibn al-Hajjaj (d. 875) record narrations describing Al-Burāq", "significance": "Canonical written documentation of the steed", "source": "Sahih al-Bukhari; Sahih Muslim" },
+      { "date": "1436", "event": "Mi'rajnama (Persian, Timurid period) produced in Herat, with elaborate paintings of Al-Burāq", "significance": "Major milestone in the visual tradition", "source": "Mi'rajnama, Bibliothèque nationale de France, MS Suppl. turc 190" },
+      { "date": "1929", "event": "Buraq Wall riots in Jerusalem", "significance": "Modern political crystallisation of the religious significance of the Buraq Wall", "source": "British Mandate documents" }
+    ],
+    "modern_era": "Al-Burāq remains a central image in Islamic devotional culture, art, and architecture. The steed appears in popular religious iconography across the Islamic world, especially in South Asia, Iran, Turkey, and the Levant, and in modern children's literature and film. Sites in Jerusalem associated with the journey continue to be places of religious veneration and contemporary political tension."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -91,35 +163,115 @@
     "notable": [],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": [
+      {
+        "id": "buraq-evidence-bukhari",
+        "type": "hadith collection",
+        "name": "Sahih al-Bukhari (Kitab Bad' al-Khalq, Kitab Manaqib al-Ansar)",
+        "date": "9th century",
+        "description": "Canonical Sunni hadith collection containing narrations of the Isra and Mi'raj that describe Al-Burāq.",
+        "status": "verified",
+        "analysis": "One of the two most authoritative hadith collections in Sunni Islam.",
+        "source": "Muhammad al-Bukhari (d. 870)"
+      },
+      {
+        "id": "buraq-evidence-muslim",
+        "type": "hadith collection",
+        "name": "Sahih Muslim (Kitab al-Iman)",
+        "date": "9th century",
+        "description": "Canonical Sunni hadith collection that includes descriptions of Al-Burāq within the Mi'raj narrations.",
+        "status": "verified",
+        "analysis": "One of the two most authoritative hadith collections in Sunni Islam.",
+        "source": "Muslim ibn al-Hajjaj (d. 875)"
+      },
+      {
+        "id": "buraq-evidence-mirajnama-1436",
+        "type": "manuscript",
+        "name": "Mi'rajnama (Timurid)",
+        "date": "1436",
+        "description": "Illuminated Timurid Persian manuscript with full-page paintings of the Mi'raj featuring Al-Burāq.",
+        "status": "verified",
+        "analysis": "Major Persianate visual reference for the artistic tradition.",
+        "source": "Bibliothèque nationale de France, MS Suppl. turc 190"
+      }
+    ]
   },
+
   "theories": {
-    "paranormal": [],
+    "paranormal": [
+      {
+        "name": "Sacred celestial steed (traditional Islamic view)",
+        "description": "Within Islamic tradition, Al-Burāq is a real divinely-sent creature that carried the Prophet during the Isra and Mi'raj.",
+        "proponents": ["Sunni and Shia hadith scholars", "Islamic theology"],
+        "evidence_cited": ["Hadith narrations in Sahih al-Bukhari and Sahih Muslim", "Quranic reference to the night journey"]
+      }
+    ],
     "scientific": [],
-    "skeptical": []
+    "skeptical": [
+      {
+        "name": "Symbolic / visionary reading",
+        "description": "Some Muslim theologians and modernist scholars treat the night journey as a spiritual or visionary experience, with Al-Burāq as a symbolic mount rather than a physical creature.",
+        "proponents": ["Various Islamic modernist theologians"],
+        "evidence_cited": ["Quranic narration that does not specify a literal steed", "Variant readings of the Mi'raj as a spiritual ascent"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Islamic prophetic narrative of the Isra and Mi'raj",
+        "Devotional veneration of the night journey on Lailat al-Mi'raj (27 Rajab)",
+        "Pilgrim association of the Buraq Wall in Jerusalem with the steed"
+      ],
+      "stories": [
+        "Hadith narrations of the Prophet's encounter with Al-Burāq sent by Jibrīl",
+        "Tradition relating that Al-Burāq carried Ibrahim between Mecca and Canaan"
+      ],
+      "beliefs": "Lailat al-Mi'raj is observed annually on 27 Rajab in many Muslim communities, commemorating the night journey on which Al-Burāq carried the Prophet."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
+      "literature": [
+        "Numerous Islamic devotional works recounting the Isra and Mi'raj",
+        "The Book of Muhammad's Ladder (Liber Scale Machometi) — medieval Christian Latin and Romance translations of a Mi'raj narrative"
+      ],
+      "film_tv": [
+        "Al-Burāq features in many Islamic-world animated and live-action religious films, including treatments of the Mi'raj"
+      ],
       "games": [],
-      "other": []
+      "music": [
+        "Mi'raj nasheeds and Sufi devotional music recurrently invoke Al-Burāq"
+      ],
+      "other": [
+        "Persistent imagery in trucker art, popular posters, and shrine paintings across the Muslim world",
+        "Architectural use of the name in mosques and madrasas"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
-    "organizations": [],
-    "ongoing_studies": "None documented"
+    "researchers": [
+      { "name": "Christiane Gruber", "affiliation": "University of Michigan (Islamic art history)", "contribution": "Scholarship on Mi'raj manuscript painting and the iconography of Al-Burāq", "period": "2000s–present" },
+      { "name": "Encyclopædia Iranica contributors", "affiliation": "Encyclopædia Iranica", "contribution": "Linguistic and historical entries on Borāq", "period": "1980s–present" }
+    ],
+    "organizations": [
+      { "name": "Encyclopædia Iranica", "url": "https://www.iranicaonline.org/", "focus": "Scholarly reference for Persianate Islamic culture" },
+      { "name": "Encyclopaedia of Islam (Brill)", "url": "https://referenceworks.brillonline.com/browse/encyclopaedia-of-islam-2", "focus": "Standard scholarly reference for Islamic studies" }
+    ],
+    "ongoing_studies": "Ongoing scholarship in Islamic art history, hadith studies, and history of religion, especially around Mi'raj iconography and the political symbolism of the Buraq Wall."
   },
-  "sources": []
+
+  "sources": [
+    { "id": "wikipedia-buraq", "type": "website", "title": "Buraq", "publication": "Wikipedia", "url": "https://en.wikipedia.org/wiki/Buraq", "accessed": "2026-05-07" },
+    { "id": "iranica-boraq", "type": "website", "title": "Borāq", "publication": "Encyclopædia Iranica", "url": "https://www.iranicaonline.org/articles/boraq", "accessed": "2026-05-07" },
+    { "id": "gruber-2018", "type": "book", "title": "The Praiseworthy One: The Prophet Muhammad in Islamic Texts and Images", "authors": ["Christiane Gruber"], "publication": "Indiana University Press", "date": "2018", "isbn": "978-0253039637" },
+    { "id": "sahih-bukhari", "type": "book", "title": "Sahih al-Bukhari", "authors": ["Muhammad al-Bukhari"], "publication": "Various editions", "date": "9th century" }
+  ]
 }
